@@ -205,36 +205,38 @@ const PROJECTS = [
     number: "01",
   },
   {
-    name: {
-      en: "Food Delivery Platform",
-      ar: "أكلي — منصة توصيل الطعام",
-    },
-    slug: "Akli",
-    description: {
-      en: "A customer-and-vendor food delivery platform built around order flows, location-aware delivery pricing, and real-time communication.",
-      ar: "منصة لتوصيل الطعام للعميل والمطعم، تعتمد على إدارة الطلبات، وحساب رسوم التوصيل حسب المسافة، والتواصل الفوري.",
-    },
-    highlights: {
-      en: [
-        "Customer and vendor workflows",
-        "GPS + Haversine delivery calculation",
-        "Multi-restaurant cart logic",
-        "Vodafone Cash / InstaPay payment proof flow",
-        "Real-time order communication",
-      ],
-      ar: [
-        "Workflow منفصل للعميل والمطعم",
-        "حساب المسافة ورسوم التوصيل باستخدام GPS وHaversine",
-        "سلة تدعم الطلب من أكثر من مطعم",
-        "Workflow لإثبات الدفع عبر Vodafone Cash وInstaPay",
-        "تواصل فوري أثناء الطلب",
-      ],
-    },
-    stack: ["Next.js", "Express", "PostgreSQL", "Socket.IO", "Leaflet"],
-    link: "https://food-front-rho.vercel.app/",
-    accent: "orange" as ColorName,
-    number: "02",
+  name: {
+    en: "Akly — Food Delivery Platform",
+    ar: "أكلي — منصة توصيل الطعام",
   },
+  slug: "akly",
+  description: {
+    en: "A full food-delivery platform connecting customers and restaurants, with instant orders and scheduled meal orders for a set date and time, distance-based delivery fees, and live order updates from checkout to delivery.",
+    ar: "منصة توصيل طعام متكاملة بتربط العميل بالمطعم، فيها طلبات فورية وحجز وجبات ليوم وساعة معينة، ورسوم توصيل بتتحسب حسب المسافة، ومتابعة لحظية لحالة الطلب من أول ما يتعمل لحد ما يوصل.",
+  },
+  highlights: {
+    en: [
+      "Separate customer and restaurant dashboards",
+      "Scheduled meal orders for gatherings and events",
+      "GPS-based delivery fees calculated by distance",
+      "Multi-restaurant cart with per-restaurant checkout",
+      "Vodafone Cash / InstaPay payment with proof upload",
+      "Real-time order status and in-app chat",
+    ],
+    ar: [
+      "لوحة تحكم منفصلة للعميل والمطعم",
+      "حجز وجبات مسبقًا ليوم وساعة معينة للعزومات والمناسبات",
+      "رسوم توصيل حسب المسافة باستخدام GPS",
+      "سلة تدعم الطلب من أكثر من مطعم",
+      "دفع بفودافون كاش وإنستاباي مع رفع إثبات الدفع",
+      "متابعة لحظية لحالة الطلب ومحادثة داخل المنصة",
+    ],
+  },
+  stack: ["Next.js", "React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Socket.IO", "Leaflet"],
+  link: "https://akly-front.vercel.app/",
+  accent: "orange" as ColorName,
+  number: "02",
+},
   {
     name: {
       en: "WealthWise AI",
